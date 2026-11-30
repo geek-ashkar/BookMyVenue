@@ -48,15 +48,10 @@ function AdminLoginPage() {
         <br />
         <input
           id="email"
-
-          type="email"
-          
-          value={email}
-          
-          onChange={(event) => setEmail(event.target.value)}
-          
+          type="email"          
+          value={email}          
+          onChange={(event) => setEmail(event.target.value)}          
           placeholder="Enter admin email"
-          
           required
         />
       </div>
