@@ -22,13 +22,9 @@ function AdminLoginPage() {
         email,
         password,
       });
-
       console.log("Root Admin Login Response:", response.data);
-
       login(response.data.token, response.data.user);
-
       alert(response.data.message);
-
       navigate("/admin/dashboard");
     } catch (error: any) {
       console.error(error);
@@ -48,15 +44,10 @@ function AdminLoginPage() {
         <br />
         <input
           id="email"
-
-          type="email"
-          
-          value={email}
-          
-          onChange={(event) => setEmail(event.target.value)}
-          
+          type="email"          
+          value={email}          
+          onChange={(event) => setEmail(event.target.value)}        
           placeholder="Enter admin email"
-
           required
         />
       </div>
