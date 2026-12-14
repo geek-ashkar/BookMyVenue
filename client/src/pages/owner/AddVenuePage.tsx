@@ -170,30 +170,21 @@ function AddVenuePage (){
             type="file"
             onChange={(e) =>setOwnershipProof(e.target.files ? e.target.files[0] : null)}/>
         </div>
-
         <br/>
-
         <div>
           <label>Business Registration</label>
           <br/>
           <input type ="file" onChange={(e) =>setBusinessRegistration(e.target.files ? e.target.files[0] : null) } />
         </div>
-
         <br/>
-
         <div>
           <label>Venue Photos</label>
         <br />
         <br />
-
-        <ImageDropzone images={images}setImages={setImages}/>
-        
+        <ImageDropzone images={images}setImages={setImages}/>        
         </div>
-
         <button type="submit">Add venue</button>
-
-      </form>
-    
+      </form>    
     </div>
   );
 }
