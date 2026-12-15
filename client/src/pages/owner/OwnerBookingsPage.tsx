@@ -30,7 +30,6 @@ function OwnerBookingsPage() {
     const fetchBookings = async () => {
       try {
         const response = await api.get(url);
-
         setBookings(response.data.bookings);
       } catch (error) {
         console.error(error);
