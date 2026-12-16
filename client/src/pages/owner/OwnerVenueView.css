@@ -340,7 +340,6 @@
   min-height: 300px;
   place-content: center;
 }
-
 .state-message button {
   margin: 12px auto 0;
   padding: 10px 16px;
@@ -361,37 +360,30 @@
   border-radius: 50%;
   animation: owner-dashboard-spin 800ms linear infinite;
 }
-
 @keyframes owner-dashboard-spin {
   to {
     transform: rotate(360deg);
   }
 }
-
 @media (max-width: 700px) {
   .owner-dashboard {
     width: min(100% - 28px, 1400px);
     padding-top: 30px;
   }
-
   .owner-dashboard__header {
     align-items: flex-start;
     flex-direction: column;
   }
-
   .owner-dashboard__header .add-venue-btn {
     width: 100%;
   }
-
   .owner-dashboard__content {
     padding-top: 30px;
   }
-
   .owner-venue-grid {
     grid-template-columns: 1fr;
     gap: 20px;
   }
-
   .owner-venue-card {
     max-width: 460px;
     width: 100%;
